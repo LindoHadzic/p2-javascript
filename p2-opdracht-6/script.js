@@ -1,11 +1,8 @@
-function kleur_aanpassen () {
+const colors = ["red", "green", "blue"];
+let index = 0;
 
-//Haal het element titel op uit het HTML document en sla het op in de de variabele "titel"
-let titel = document.getElementById("titel")
-//Pas de titel naar de kleur rood door .style.color te gebruiken
-titel.style.color = "red";
-//Pas de titel naar de kleur rood door .style.color te gebruiken
-titel.innerHTML = "<b>Inhoud aangepast!</b>";
+function changecolor() {
+    let text = document.getElementById("text");
+    text.style.color = colors[index];
+    index = (index + 1) % colors.length;
 }
-
-kleur_aanpassen();

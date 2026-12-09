@@ -6,6 +6,7 @@
     <title>Home</title>
     <link rel="stylesheet" href="main.css">
     <link rel="icon" type="img/png" href="naam.png">
+    <script src="script.js" defer></script>
 </head>
 <body>
     <nav>
@@ -31,6 +32,13 @@
     <h3>
         SOD1A
     </h3>
+
+    <div id="cookie-banner">
+        <p id="cookie-text">Deze site gebruikt cookies. Prima?</p>
+        <button id="accept-button" onclick="acceptCookies()">Accepteren</button>
+        <button id="refuse-button" onclick="refuseCookies()">Weigeren</button>
+        <button id="refuse-again-button" onclick="refuseAgain()">Echt niet</button>
+    </div>
 
     <img class="pf" src="lh-foto.png" alt="br" >
 

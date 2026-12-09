@@ -111,6 +111,21 @@ h2 {
     margin-bottom: 70px;
 }
 
+#cookie-banner {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #1a1a1a;
+    color: white;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+#refuse-again-button {
+    display: none; /* Stap 3 */
+}
+
 a{
     color: #FBFCFF;
     text-decoration: none;

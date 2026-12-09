@@ -213,7 +213,7 @@ body {
   border-radius: 8px;
   padding-left: 10px;
   padding-right: 10px;
-  gap: 155px;
+  gap: 100px;
   font-size: 25px;
   width: 100%;
 }
@@ -447,6 +447,10 @@ footer {
   background-color: #605856;
   border-radius: 8px;
   margin-top: 400px;
+}
+
+.fbl {
+  margin-top: 625px;
 }
 
 .fme {

@@ -1,3 +1,13 @@
+const wordCount = 342;
+const wordsPerMinute = 200;
+const readingTime = Math.ceil(wordCount / wordsPerMinute);
+
+// Display the calculated reading time inside the HTML span element
+const readingTimeElement = document.getElementById("reading-time");
+if (readingTimeElement) {
+  readingTimeElement.innerHTML = readingTime + " min lezen";
+}
+
 function acceptCookies() {
     // Hide the entire cookie banner when accepted
     document.getElementById("cookie-banner").style.display = "none";

@@ -206,15 +206,18 @@ body {
   color: #FBFCFF;
 }
 
-.menu {
+#menu-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
   background-color: #605856;
-  color: #FBFCFF;
+  color: #fbfcff;
   list-style: none;
   border-radius: 8px;
   padding-left: 10px;
   padding-right: 10px;
   gap: 155px;
-  font-size: 25px;
+  font-size: 20px;
   width: 100%;
 }
 
@@ -235,6 +238,20 @@ nav a:hover {
   justify-content: center;
   gap: 40px;
   padding: 15px 20px;
+}
+
+#menu-button {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+#menu {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
 }
 
 .contact {
@@ -516,6 +533,21 @@ footer {
     flex-direction: column;
     align-items: center;
   }
+
+  @media (max-width: 768px) {
+  #menu-button {
+    display: block;
+  }
+
+  #menu {
+    display: none;
+    flex-direction: column;
+  }
+
+  #menu.open {
+    display: block;
+  }
+}
 
   .demon,
   .website,
